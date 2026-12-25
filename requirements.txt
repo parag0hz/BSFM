@@ -1,0 +1,8 @@
+# Versions of the environment in which the models of the paper were trained and sampled (Python 3.12, CUDA build of PyTorch).
+torch==2.13.0
+numpy==2.5.2
+scipy==1.18.0
+pandas==3.0.5
+# Preprocessing and R-peak detection (prep/, signals/)
+neurokit2==0.2.13
+PyWavelets==1.8.0

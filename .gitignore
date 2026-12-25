@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+/data/
+/runs/
+/gen/
+/results/
+*.npy
+*.pt
+*.csv
+*.csv.gz
+.env
